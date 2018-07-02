@@ -1,8 +1,8 @@
-### Contexto
+# Contexto
 
 Como descrito na introdução acima, a divulgação de notícias e eventos, por exemplo, para os egressos da universidade é de interesse da comunidade acadêmica e fomenta/permetua o contato do ex-aluno com a mesma.
 
-### Diagramas
+# Diagramas
 
 ![Diagrama de implantação.](https://github.com/matheuspiment/sigaa-egressos/blob/master/docs/diagrama-implantacao.png)
 > Figura 1 - Diagrama de implantação.
@@ -14,7 +14,7 @@ Conforme apresentado na figura 1 a comunicação entre o SIGAA-UFG e EMITTER, SE
 ![Diagrama de dependência](https://github.com/matheuspiment/sigaa-egressos/blob/master/docs/diagrama-dependencia.png)
 > Figura 2 - Diagrama de dependência.
 
-### Ferramentas/Tecnologias
+# Ferramentas/Tecnologias
 
 A "simplicidade" foi o fator determinante nas escolhas técnicas, bem como a familiaridade dos integrantes envolvidos. O objetivo principal foi a adoção de ferramentas/tecnologias com um grande ecossistema/comunidade e que auxiliassem na ornanização dos artefatos e do workflow de desenvolvimento do projeto.
 
