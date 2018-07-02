@@ -5,38 +5,38 @@
 * [publish()](#publishmessage-ttl)
 * [onMessage()](#onmessagecallback)
 
-### connect()
+# connect()
 
 Conecta no broker emitter.
 
-### disconnect()
+# disconnect()
 
 Desconecta do broker.
 
-### subscribe(last)
+# subscribe(last)
 
 Inscreve-se no canal.
 
 * `last` - número | opicional - Defini quantas mensagens armazenadas você deseja recuperar.
 
-### unsubscribe()
+# unsubscribe()
 
 Desescreve do canal.
 
-### publish(message, ttl)
+# publish(message, ttl)
 
 Publica a mensagem no canal.
 
 * `message` - objeto | requerido - Um objeto javascript com [essa estrutura](#estrutura-da-mensagem).
 * `ttl` - número | opicional - É o tempo de vida da mensagem, em segundos.
 
-### onMessage(callback)
+# onMessage(callback)
 
 Definir a função callback para os pacotes de mensagens recebidos.
 
 * `callback(message)` - function | requerido - Função callback para os pacotes de mensagens recebidos. O argumento `message` segue [essa estrutura](#estrutura-da-mensagem).
 
-## Estrutura da Mensagem
+# Estrutura da Mensagem
 
 As mensagens publicadas e recebidas seguem o modelo/esquema abaixo, onde essas chaves são as requeridas, podendo haver outras.
 
